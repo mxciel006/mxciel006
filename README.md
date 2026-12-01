@@ -1,4 +1,4 @@
-# Miguel de Oliveira Maciel
+# Miguel de O. Maciel
 
 Desenvolvo automações e ferramentas para processamento de dados, com foco em Python, SQL e integração de sistemas.
 
