@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://media1.tenor.com/m/tSyuXcSyC6AAAAAd/kaneki-ghoul.gif" width="600" height="140" alt="Kaneki — Tokyo Ghoul">
+  <img src="https://media1.tenor.com/m/koKf4NY5ELoAAAAd/tokyo-ghoul-anime.gif" width="600" height="140" alt="Kaneki — Tokyo Ghoul">
 </p>
 
-<!-- Banner: https://tenor.com/view/kaneki-ghoul-edit-black-banner-gif-13055001137595419552 -->
+<!-- Banner: https://tenor.com/view/tokyo-ghoul-anime-kaneki-gif-7620714 -->
 
 <h1 align="center">Miguel de O. Maciel</h1>
 
