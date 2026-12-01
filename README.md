@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://cdn.pfps.gg/banners/6762-tokyo-ghoul.gif" width="600" alt="Kaneki — Tokyo Ghoul">
+  <img src="https://media1.tenor.com/m/MlwSrRMYcDYAAAAd/tokyo-ghoul-ken-kaneki.gif" height="140" alt="Kaneki — Tokyo Ghoul">
 </p>
 
-<!-- Banner: Cost / https://pfps.gg/banner/6762-tokyo-ghoul -->
+<!-- Banner: https://tenor.com/view/tokyo-ghoul-ken-kaneki-anime-gif-16575728 -->
 
 <h1 align="center">Miguel de O. Maciel</h1>
 
