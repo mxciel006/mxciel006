@@ -13,7 +13,7 @@
 
 ## Formação
 
-- **Ensino Médio Técnico em T.I.** — Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais · *Concluído*
+- **Ensino Médio Técnico em T.I.** — Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais (IF) · *Concluído*
 - **Sistemas de Informação** — Universidade do Vale do Sapucaí (Univás) · *Graduação em andamento*
 
 ## Interesses
