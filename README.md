@@ -13,12 +13,12 @@
 
 ## Formação
 
-- **Ensino Médio Técnico em T.I.** — Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais — Campus Inconfidentes · *Concluído*
+- **Ensino Médio Técnico em T.I.** — Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais · *Concluído*
 - **Sistemas de Informação** — Universidade do Vale do Sapucaí (Univás) · *Graduação em andamento*
 
 ## Interesses
 
-Desenvolvimento de Software, Automação de Processos, Bancos de Dados (SQL), Cloud Computing e Infraestrutura.
+Desenvolvimento de Software, Automação de Processos, Bancos de Dados (SQL) e Infraestrutura.
 
 ## Tecnologias
 
